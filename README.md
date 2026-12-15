@@ -23,4 +23,9 @@ Away from the electronics bench, I sing in the local choir, play in the local co
 
 When the snow finally disappears from Røldal, you might find me exploring the Norwegian countryside on my Yamaha Super Ténéré 1200.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/terje)
+## Get in touch
+
+I'm always interested in exchanging ideas, discussing technology and exploring opportunities for collaboration.
+
+- **Professional enquiries** — [LinkedIn](https://www.linkedin.com/in/terje)
+- **Technical discussions** — Open an issue in the relevant repository or use GitHub Discussions where available.
