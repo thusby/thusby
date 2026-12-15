@@ -1,6 +1,6 @@
 # Terje Husby
 
-**Technology advisor · Systems architect · Amateur radio operator LA3MAA**  
+**Technology advisor · Systems architect **  
 Røldal, Norway
 
 I work with electronics, software and infrastructure. Through Electric Farm AS, I advise organisations on system architecture, digitalisation and technology procurement.
